@@ -1,0 +1,6 @@
+Welcome to the Legendofpenguins wiki!
+This will only cover the downloading, unziping, and gameplay.
+
+To download Legend of penguins, go to my repository's homepage. The easy way to find it would be to search the section "stars". Click "releases" To download the game, click "legend_of_penguins.zip". for source code, click "Source code(zip)" or "Source code(tar.gz)".
+
+to unzip the game, 
